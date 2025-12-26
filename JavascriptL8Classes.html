@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Classes in javascript</title>
+    </head>
+    <body>
+        <script>
+
+            class railway{ 
+                ticket (name ,number)  {
+                    console.log("hey my name is",name,"hey my ticket number is",number)
+                }
+                seat(name,number) {
+                    console.log("hey my name is",name,"hey my number is" ,number)
+
+                }
+
+            }
+            class flight extends railway{
+                fly(ticket,name) {
+                    console.log("hey my ticket number is",ticket,"and my name is",name)
+
+                }
+            }
+            alex = new railway
+            alex.ticket("Alex","C12")
+            alex.seat("Alex","D3")
+            
+            
+            
+
+
+             Harry = new flight
+             Harry.fly("A1","Harry")
+
+
+
+
+
+            
+        </script>
+    </body>
+</html>
